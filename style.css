@@ -1,0 +1,58 @@
+body {
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    padding: 20px;
+    color: #1f2937;
+    background: linear-gradient(145deg, #f9fbff, #f3fbf7);
+}
+
+h2 {
+    margin-bottom: 6px;
+}
+
+.hint {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #4b5563;
+}
+
+#actionBtn {
+    padding: 10px 18px;
+    border: 2px solid #0f766e;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #0f766e;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 4px 10px rgba(15, 118, 110, 0.15);
+}
+
+#actionBtn:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+#actionBtn.tap {
+    transform: scale(0.97);
+}
+
+#actionBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    border-left: 6px solid #0f766e;
+    background: #ffffff;
+}
+
+#status.success {
+    border-left-color: #15803d;
+}
+
+#status.limit {
+    border-left-color: #b91c1c;
+}
